@@ -1,0 +1,230 @@
+
+================ SMART DELIVERY ROUTE OPTIMIZER ================
+ 1. Load sample network (5 cities)        7. Shortest path between two locations
+ 2. Load network from CSV files           8. BFS / DFS / connectivity check
+ 3. Add location                          9. Manage deliveries (add / load / clear)
+ 4. Add road                             10. Optimise delivery schedule
+ 5. Remove road                          11. Visualise last route (PNG)
+ 6. View network                         12. Performance benchmark
+ 0. Exit
+================================================================
+Enter choice: Invalid choice - please enter a number from 0 to 12.
+
+================ SMART DELIVERY ROUTE OPTIMIZER ================
+ 1. Load sample network (5 cities)        7. Shortest path between two locations
+ 2. Load network from CSV files           8. BFS / DFS / connectivity check
+ 3. Add location                          9. Manage deliveries (add / load / clear)
+ 4. Add road                             10. Optimise delivery schedule
+ 5. Remove road                          11. Visualise last route (PNG)
+ 6. View network                         12. Performance benchmark
+ 0. Exit
+================================================================
+Enter choice: [Error] The network is empty - use option 1 or 2 first.
+
+================ SMART DELIVERY ROUTE OPTIMIZER ================
+ 1. Load sample network (5 cities)        7. Shortest path between two locations
+ 2. Load network from CSV files           8. BFS / DFS / connectivity check
+ 3. Add location                          9. Manage deliveries (add / load / clear)
+ 4. Add road                             10. Optimise delivery schedule
+ 5. Remove road                          11. Visualise last route (PNG)
+ 6. View network                         12. Performance benchmark
+ 0. Exit
+================================================================
+Enter choice: Loaded sample network and 4 deliveries. Depot = Delhi.
+
+================ SMART DELIVERY ROUTE OPTIMIZER ================
+ 1. Load sample network (5 cities)        7. Shortest path between two locations
+ 2. Load network from CSV files           8. BFS / DFS / connectivity check
+ 3. Add location                          9. Manage deliveries (add / load / clear)
+ 4. Add road                             10. Optimise delivery schedule
+ 5. Remove road                          11. Visualise last route (PNG)
+ 6. View network                         12. Performance benchmark
+ 0. Exit
+================================================================
+Enter choice: Network: 5 locations, 7 roads
+
+Adjacency list (km):
+  Delhi          -> Faridabad(32), Ghaziabad(28), Gurgaon(30), Noida(25)
+  Gurgaon        -> Delhi(30), Faridabad(35)
+  Noida          -> Delhi(25), Faridabad(30), Ghaziabad(20)
+  Faridabad      -> Delhi(32), Gurgaon(35), Noida(30)
+  Ghaziabad      -> Delhi(28), Noida(20)
+Depot: Delhi   Connected: True
+
+================ SMART DELIVERY ROUTE OPTIMIZER ================
+ 1. Load sample network (5 cities)        7. Shortest path between two locations
+ 2. Load network from CSV files           8. BFS / DFS / connectivity check
+ 3. Add location                          9. Manage deliveries (add / load / clear)
+ 4. Add road                             10. Optimise delivery schedule
+ 5. Remove road                          11. Visualise last route (PNG)
+ 6. View network                         12. Performance benchmark
+ 0. Exit
+================================================================
+Enter choice: Source     : Destination: Shortest distance: 58 km
+Path: Gurgaon -> Delhi -> Ghaziabad
+
+================ SMART DELIVERY ROUTE OPTIMIZER ================
+ 1. Load sample network (5 cities)        7. Shortest path between two locations
+ 2. Load network from CSV files           8. BFS / DFS / connectivity check
+ 3. Add location                          9. Manage deliveries (add / load / clear)
+ 4. Add road                             10. Optimise delivery schedule
+ 5. Remove road                          11. Visualise last route (PNG)
+ 6. View network                         12. Performance benchmark
+ 0. Exit
+================================================================
+Enter choice: Source     : Destination: [Error] Unknown location: 'Mumbai'.
+
+================ SMART DELIVERY ROUTE OPTIMIZER ================
+ 1. Load sample network (5 cities)        7. Shortest path between two locations
+ 2. Load network from CSV files           8. BFS / DFS / connectivity check
+ 3. Add location                          9. Manage deliveries (add / load / clear)
+ 4. Add road                             10. Optimise delivery schedule
+ 5. Remove road                          11. Visualise last route (PNG)
+ 6. View network                         12. Performance benchmark
+ 0. Exit
+================================================================
+Enter choice: From: To  : Distance (km): [Error] 'abc' is not a valid number.
+
+================ SMART DELIVERY ROUTE OPTIMIZER ================
+ 1. Load sample network (5 cities)        7. Shortest path between two locations
+ 2. Load network from CSV files           8. BFS / DFS / connectivity check
+ 3. Add location                          9. Manage deliveries (add / load / clear)
+ 4. Add road                             10. Optimise delivery schedule
+ 5. Remove road                          11. Visualise last route (PNG)
+ 6. View network                         12. Performance benchmark
+ 0. Exit
+================================================================
+Enter choice: From: To  : Distance (km): [Error] Distance must be greater than 0 (Dijkstra needs positive weights).
+
+================ SMART DELIVERY ROUTE OPTIMIZER ================
+ 1. Load sample network (5 cities)        7. Shortest path between two locations
+ 2. Load network from CSV files           8. BFS / DFS / connectivity check
+ 3. Add location                          9. Manage deliveries (add / load / clear)
+ 4. Add road                             10. Optimise delivery schedule
+ 5. Remove road                          11. Visualise last route (PNG)
+ 6. View network                         12. Performance benchmark
+ 0. Exit
+================================================================
+Enter choice: Start location: BFS order : Delhi -> Faridabad -> Ghaziabad -> Gurgaon -> Noida
+DFS order : Delhi -> Faridabad -> Gurgaon -> Noida -> Ghaziabad
+Hops from start: {'Delhi': 0, 'Gurgaon': 1, 'Noida': 1, 'Faridabad': 1, 'Ghaziabad': 1}
+Connected components: 1
+  1. Delhi, Faridabad, Ghaziabad, Gurgaon, Noida
+
+================ SMART DELIVERY ROUTE OPTIMIZER ================
+ 1. Load sample network (5 cities)        7. Shortest path between two locations
+ 2. Load network from CSV files           8. BFS / DFS / connectivity check
+ 3. Add location                          9. Manage deliveries (add / load / clear)
+ 4. Add road                             10. Optimise delivery schedule
+ 5. Remove road                          11. Visualise last route (PNG)
+ 6. View network                         12. Performance benchmark
+ 0. Exit
+================================================================
+Enter choice:   a) add delivery   b) load deliveries CSV   c) clear   d) list   e) set depot
+Choice:   #1   Noida          priority=2 deadline=120.0
+  #2   Gurgaon        priority=1 deadline=90.0
+  #3   Faridabad      priority=3 deadline=None
+  #4   Ghaziabad      priority=2 deadline=150.0
+
+================ SMART DELIVERY ROUTE OPTIMIZER ================
+ 1. Load sample network (5 cities)        7. Shortest path between two locations
+ 2. Load network from CSV files           8. BFS / DFS / connectivity check
+ 3. Add location                          9. Manage deliveries (add / load / clear)
+ 4. Add road                             10. Optimise delivery schedule
+ 5. Remove road                          11. Visualise last route (PNG)
+ 6. View network                         12. Performance benchmark
+ 0. Exit
+================================================================
+Enter choice: Return to depot at the end? (y/n) [y]: 
+[priority] distance = 187.0 km, finish = 300 min, late deliveries = 2
+   order : #2:Gurgaon -> #1:Noida -> #4:Ghaziabad -> #3:Faridabad
+   route : Delhi > Gurgaon > Delhi > Noida > Ghaziabad > Noida > Faridabad > Delhi
+   LATE  : [1, 4] 
+
+[deadline] distance = 187.0 km, finish = 300 min, late deliveries = 2
+   order : #2:Gurgaon -> #1:Noida -> #4:Ghaziabad -> #3:Faridabad
+   route : Delhi > Gurgaon > Delhi > Noida > Ghaziabad > Noida > Faridabad > Delhi
+   LATE  : [1, 4] 
+
+[nearest] distance = 160.0 km, finish = 260 min, late deliveries = 1
+   order : #1:Noida -> #4:Ghaziabad -> #3:Faridabad -> #2:Gurgaon
+   route : Delhi > Noida > Ghaziabad > Noida > Faridabad > Gurgaon > Delhi
+   LATE  : [2] 
+
+[balanced] distance = 143.0 km, finish = 234 min, late deliveries = 2
+   order : #2:Gurgaon -> #3:Faridabad -> #1:Noida -> #4:Ghaziabad
+   route : Delhi > Gurgaon > Faridabad > Noida > Ghaziabad > Delhi
+   LATE  : [1, 4] 
+
+[nn+2opt] distance = 143.0 km, finish = 234 min, late deliveries = 1
+   order : #4:Ghaziabad -> #1:Noida -> #3:Faridabad -> #2:Gurgaon
+   route : Delhi > Ghaziabad > Noida > Faridabad > Gurgaon > Delhi
+   LATE  : [2] 
+
+[optimal] distance = 143.0 km, finish = 234 min, late deliveries = 2
+   order : #2:Gurgaon -> #3:Faridabad -> #1:Noida -> #4:Ghaziabad
+   route : Delhi > Gurgaon > Faridabad > Noida > Ghaziabad > Delhi
+   LATE  : [1, 4] 
+
+>>> Recommended: 'nn+2opt' (fewest late deliveries, then shortest distance)
+
+================ SMART DELIVERY ROUTE OPTIMIZER ================
+ 1. Load sample network (5 cities)        7. Shortest path between two locations
+ 2. Load network from CSV files           8. BFS / DFS / connectivity check
+ 3. Add location                          9. Manage deliveries (add / load / clear)
+ 4. Add road                             10. Optimise delivery schedule
+ 5. Remove road                          11. Visualise last route (PNG)
+ 6. View network                         12. Performance benchmark
+ 0. Exit
+================================================================
+Enter choice: Saved: /home/claude/delivery_route_optimizer/outputs/route.png
+Saved: /home/claude/delivery_route_optimizer/outputs/strategy_comparison.png
+
+================ SMART DELIVERY ROUTE OPTIMIZER ================
+ 1. Load sample network (5 cities)        7. Shortest path between two locations
+ 2. Load network from CSV files           8. BFS / DFS / connectivity check
+ 3. Add location                          9. Manage deliveries (add / load / clear)
+ 4. Add road                             10. Optimise delivery schedule
+ 5. Remove road                          11. Visualise last route (PNG)
+ 6. View network                         12. Performance benchmark
+ 0. Exit
+================================================================
+Enter choice: Locations CSV path (e.g. data/ncr_locations.csv): Roads CSV path     (e.g. data/ncr_roads.csv): Loaded 5 locations, 3 roads. Depot = Delhi.
+
+================ SMART DELIVERY ROUTE OPTIMIZER ================
+ 1. Load sample network (5 cities)        7. Shortest path between two locations
+ 2. Load network from CSV files           8. BFS / DFS / connectivity check
+ 3. Add location                          9. Manage deliveries (add / load / clear)
+ 4. Add road                             10. Optimise delivery schedule
+ 5. Remove road                          11. Visualise last route (PNG)
+ 6. View network                         12. Performance benchmark
+ 0. Exit
+================================================================
+Enter choice: Source     : Destination: No route exists between Delhi and Jaipur (they are in different components).
+
+================ SMART DELIVERY ROUTE OPTIMIZER ================
+ 1. Load sample network (5 cities)        7. Shortest path between two locations
+ 2. Load network from CSV files           8. BFS / DFS / connectivity check
+ 3. Add location                          9. Manage deliveries (add / load / clear)
+ 4. Add road                             10. Optimise delivery schedule
+ 5. Remove road                          11. Visualise last route (PNG)
+ 6. View network                         12. Performance benchmark
+ 0. Exit
+================================================================
+Enter choice: Start location: BFS order : Delhi -> Gurgaon -> Noida
+DFS order : Delhi -> Gurgaon -> Noida
+Hops from start: {'Delhi': 0, 'Gurgaon': 1, 'Noida': 1}
+Connected components: 2
+  1. Delhi, Gurgaon, Noida
+  2. Jaipur, Alwar
+
+================ SMART DELIVERY ROUTE OPTIMIZER ================
+ 1. Load sample network (5 cities)        7. Shortest path between two locations
+ 2. Load network from CSV files           8. BFS / DFS / connectivity check
+ 3. Add location                          9. Manage deliveries (add / load / clear)
+ 4. Add road                             10. Optimise delivery schedule
+ 5. Remove road                          11. Visualise last route (PNG)
+ 6. View network                         12. Performance benchmark
+ 0. Exit
+================================================================
+Enter choice: Goodbye!

@@ -1,0 +1,8 @@
+from,to,distance_km
+Delhi,Gurgaon,30
+Delhi,Noida,25
+Delhi,Faridabad,32
+Delhi,Ghaziabad,28
+Gurgaon,Faridabad,35
+Noida,Faridabad,30
+Noida,Ghaziabad,20

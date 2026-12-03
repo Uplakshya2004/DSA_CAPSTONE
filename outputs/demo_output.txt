@@ -1,0 +1,94 @@
+Loaded sample network and 4 deliveries. Depot = Delhi.
+Network: 5 locations, 7 roads
+
+Adjacency list (km):
+  Delhi          -> Faridabad(32), Ghaziabad(28), Gurgaon(30), Noida(25)
+  Gurgaon        -> Delhi(30), Faridabad(35)
+  Noida          -> Delhi(25), Faridabad(30), Ghaziabad(20)
+  Faridabad      -> Delhi(32), Gurgaon(35), Noida(30)
+  Ghaziabad      -> Delhi(28), Noida(20)
+Depot: Delhi   Connected: True
+
+--- Shortest path Gurgaon -> Ghaziabad ---
+58 km via Gurgaon -> Delhi -> Ghaziabad
+
+--- Traversals from Delhi ---
+BFS: ['Delhi', 'Faridabad', 'Ghaziabad', 'Gurgaon', 'Noida']
+DFS: ['Delhi', 'Faridabad', 'Gurgaon', 'Noida', 'Ghaziabad']
+
+--- Scheduling strategies ---
+[priority] distance = 187.0 km, finish = 300 min, late deliveries = 2
+   order : #2:Gurgaon -> #1:Noida -> #4:Ghaziabad -> #3:Faridabad
+   route : Delhi > Gurgaon > Delhi > Noida > Ghaziabad > Noida > Faridabad > Delhi
+   LATE  : [1, 4] 
+
+[deadline] distance = 187.0 km, finish = 300 min, late deliveries = 2
+   order : #2:Gurgaon -> #1:Noida -> #4:Ghaziabad -> #3:Faridabad
+   route : Delhi > Gurgaon > Delhi > Noida > Ghaziabad > Noida > Faridabad > Delhi
+   LATE  : [1, 4] 
+
+[nearest] distance = 160.0 km, finish = 260 min, late deliveries = 1
+   order : #1:Noida -> #4:Ghaziabad -> #3:Faridabad -> #2:Gurgaon
+   route : Delhi > Noida > Ghaziabad > Noida > Faridabad > Gurgaon > Delhi
+   LATE  : [2] 
+
+[balanced] distance = 143.0 km, finish = 234 min, late deliveries = 2
+   order : #2:Gurgaon -> #3:Faridabad -> #1:Noida -> #4:Ghaziabad
+   route : Delhi > Gurgaon > Faridabad > Noida > Ghaziabad > Delhi
+   LATE  : [1, 4] 
+
+[nn+2opt] distance = 143.0 km, finish = 234 min, late deliveries = 1
+   order : #4:Ghaziabad -> #1:Noida -> #3:Faridabad -> #2:Gurgaon
+   route : Delhi > Ghaziabad > Noida > Faridabad > Gurgaon > Delhi
+   LATE  : [2] 
+
+[optimal] distance = 143.0 km, finish = 234 min, late deliveries = 2
+   order : #2:Gurgaon -> #3:Faridabad -> #1:Noida -> #4:Ghaziabad
+   route : Delhi > Gurgaon > Faridabad > Noida > Ghaziabad > Delhi
+   LATE  : [1, 4] 
+
+Recommended: nn+2opt
+Saved /home/claude/delivery_route_optimizer/outputs/route_sample.png
+Saved /home/claude/delivery_route_optimizer/outputs/strategy_comparison.png
+
+--- Extended NCR network (10 cities, 7 deliveries) ---
+[priority] distance = 559.0 km, finish = 874 min, late deliveries = 1
+   order : #2:Gurgaon -> #6:Ghaziabad -> #3:Greater Noida -> #5:Manesar -> #1:Meerut -> #4:Sonipat -> #7:Bahadurgarh
+   route : Delhi > Gurgaon > Delhi > Ghaziabad > Noida > Greater Noida > Faridabad > Gurgaon > Manesar > Gurgaon > Delhi > Ghaziabad > Meerut > Ghaziabad > Delhi > Sonipat > Bahadurgarh > Delhi
+   LATE  : [5] 
+
+[deadline] distance = 559.0 km, finish = 874 min, late deliveries = 1
+   order : #2:Gurgaon -> #6:Ghaziabad -> #3:Greater Noida -> #5:Manesar -> #1:Meerut -> #4:Sonipat -> #7:Bahadurgarh
+   route : Delhi > Gurgaon > Delhi > Ghaziabad > Noida > Greater Noida > Faridabad > Gurgaon > Manesar > Gurgaon > Delhi > Ghaziabad > Meerut > Ghaziabad > Delhi > Sonipat > Bahadurgarh > Delhi
+   LATE  : [5] 
+
+[nearest] distance = 443.0 km, finish = 700 min, late deliveries = 3
+   order : #6:Ghaziabad -> #1:Meerut -> #3:Greater Noida -> #2:Gurgaon -> #5:Manesar -> #7:Bahadurgarh -> #4:Sonipat
+   route : Delhi > Ghaziabad > Meerut > Ghaziabad > Noida > Greater Noida > Faridabad > Gurgaon > Manesar > Gurgaon > Delhi > Bahadurgarh > Sonipat > Delhi
+   LATE  : [3, 2, 5] 
+
+[balanced] distance = 471.0 km, finish = 742 min, late deliveries = 2
+   order : #2:Gurgaon -> #5:Manesar -> #6:Ghaziabad -> #3:Greater Noida -> #1:Meerut -> #4:Sonipat -> #7:Bahadurgarh
+   route : Delhi > Gurgaon > Manesar > Gurgaon > Delhi > Ghaziabad > Noida > Greater Noida > Noida > Ghaziabad > Meerut > Ghaziabad > Delhi > Sonipat > Bahadurgarh > Delhi
+   LATE  : [6, 3] 
+
+[nn+2opt] distance = 443.0 km, finish = 700 min, late deliveries = 3
+   order : #6:Ghaziabad -> #1:Meerut -> #3:Greater Noida -> #2:Gurgaon -> #5:Manesar -> #7:Bahadurgarh -> #4:Sonipat
+   route : Delhi > Ghaziabad > Meerut > Ghaziabad > Noida > Greater Noida > Faridabad > Gurgaon > Manesar > Gurgaon > Delhi > Bahadurgarh > Sonipat > Delhi
+   LATE  : [3, 2, 5] 
+
+[optimal] distance = 443.0 km, finish = 700 min, late deliveries = 4
+   order : #1:Meerut -> #6:Ghaziabad -> #3:Greater Noida -> #2:Gurgaon -> #5:Manesar -> #4:Sonipat -> #7:Bahadurgarh
+   route : Delhi > Ghaziabad > Meerut > Ghaziabad > Noida > Greater Noida > Faridabad > Gurgaon > Manesar > Gurgaon > Delhi > Sonipat > Bahadurgarh > Delhi
+   LATE  : [6, 3, 2, 5] 
+
+Saved /home/claude/delivery_route_optimizer/outputs/route_ncr.png
+
+--- Disconnected network ---
+Connected: False | components: [['Delhi', 'Gurgaon', 'Noida'], ['Jaipur', 'Alwar']]
+Delhi -> Jaipur: (inf, [])
+[nn+2opt] distance = 110.0 km, finish = 175 min, late deliveries = 1
+   order : #3:Noida -> #1:Gurgaon
+   route : Delhi > Noida > Delhi > Gurgaon > Delhi
+   LATE  : [1]
+   UNREACHABLE (skipped): [(2, 'Jaipur')]

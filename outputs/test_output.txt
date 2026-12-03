@@ -1,0 +1,42 @@
+test_21_single_node_graph (test_all.TestBoundary.test_21_single_node_graph) ... ok
+test_22_empty_graph (test_all.TestBoundary.test_22_empty_graph) ... ok
+test_23_source_equals_target (test_all.TestBoundary.test_23_source_equals_target) ... ok
+test_24_no_deliveries (test_all.TestBoundary.test_24_no_deliveries) ... ok
+test_25_single_delivery_round_trip (test_all.TestBoundary.test_25_single_delivery_round_trip) ... ok
+test_26_delivery_at_depot (test_all.TestBoundary.test_26_delivery_at_depot) ... ok
+test_27_two_deliveries_same_location (test_all.TestBoundary.test_27_two_deliveries_same_location) ... ok
+test_28_open_route_without_return (test_all.TestBoundary.test_28_open_route_without_return) ... ok
+test_29_remove_road_disconnects_graph (test_all.TestBoundary.test_29_remove_road_disconnects_graph) ... ok
+test_30_remove_location (test_all.TestBoundary.test_30_remove_location) ... ok
+test_31_components_found (test_all.TestDisconnected.test_31_components_found) ... ok
+test_32_unreachable_gives_infinity (test_all.TestDisconnected.test_32_unreachable_gives_infinity) ... ok
+test_33_all_algorithms_report_inf (test_all.TestDisconnected.test_33_all_algorithms_report_inf) ... ok
+test_34_unreachable_deliveries_skipped_not_crashed (test_all.TestDisconnected.test_34_unreachable_deliveries_skipped_not_crashed) ... ok
+test_35_random_disconnected_graph (test_all.TestDisconnected.test_35_random_disconnected_graph) ... ok
+test_12_negative_distance_rejected (test_all.TestInvalid.test_12_negative_distance_rejected) ... ok
+test_13_zero_nan_inf_and_text_distance_rejected (test_all.TestInvalid.test_13_zero_nan_inf_and_text_distance_rejected) ... ok
+test_14_self_loop_rejected (test_all.TestInvalid.test_14_self_loop_rejected) ... ok
+test_15_duplicate_and_empty_location_rejected (test_all.TestInvalid.test_15_duplicate_and_empty_location_rejected) ... ok
+test_16_unknown_location_rejected (test_all.TestInvalid.test_16_unknown_location_rejected) ... ok
+test_17_bad_priority_and_deadline_rejected (test_all.TestInvalid.test_17_bad_priority_and_deadline_rejected) ... ok
+test_18_bad_files_rejected (test_all.TestInvalid.test_18_bad_files_rejected) ... ok
+test_19_unknown_strategy_rejected (test_all.TestInvalid.test_19_unknown_strategy_rejected) ... ok
+test_20_brute_force_limit_enforced (test_all.TestInvalid.test_20_brute_force_limit_enforced) ... ok
+test_36_large_graph_runs_quickly (test_all.TestScale.test_36_large_graph_runs_quickly) ... ok
+test_37_large_scheduling_run (test_all.TestScale.test_37_large_scheduling_run) ... ok
+test_01_shortest_path_known_answer (test_all.TestValid.test_01_shortest_path_known_answer) ... ok
+test_02_indirect_route_beats_direct_edge (test_all.TestValid.test_02_indirect_route_beats_direct_edge) ... ok
+test_03_three_algorithms_agree_on_random_graphs (test_all.TestValid.test_03_three_algorithms_agree_on_random_graphs) ... ok
+test_04_case_insensitive_lookup (test_all.TestValid.test_04_case_insensitive_lookup) ... ok
+test_05_bfs_dfs_visit_every_node_once (test_all.TestValid.test_05_bfs_dfs_visit_every_node_once) ... ok
+test_06_priority_heap_order (test_all.TestValid.test_06_priority_heap_order) ... ok
+test_07_earliest_deadline_first (test_all.TestValid.test_07_earliest_deadline_first) ... ok
+test_08_every_strategy_serves_all_stops (test_all.TestValid.test_08_every_strategy_serves_all_stops) ... ok
+test_09_two_opt_never_worse_and_optimal_is_lower_bound (test_all.TestValid.test_09_two_opt_never_worse_and_optimal_is_lower_bound) ... ok
+test_10_csv_round_trip (test_all.TestValid.test_10_csv_round_trip) ... ok
+test_11_late_delivery_detected (test_all.TestValid.test_11_late_delivery_detected) ... ok
+
+----------------------------------------------------------------------
+Ran 37 tests in 0.177s
+
+OK
